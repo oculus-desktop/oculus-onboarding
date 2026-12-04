@@ -26,7 +26,7 @@ public class Utils {
                 _documentation_url = Environment.get_os_info (GLib.OsInfoKey.DOCUMENTATION_URL);
 
                 if (_documentation_url == null) {
-                    _documentation_url = "https://elementary.io/docs/learning-the-basics";
+                    _documentation_url = "https://oculusdesktop.com/basics";
                 }
             }
 
@@ -41,7 +41,7 @@ public class Utils {
                 _support_url = Environment.get_os_info (GLib.OsInfoKey.SUPPORT_URL);
 
                 if (_support_url == null) {
-                    _support_url = "https://elementary.io/support";
+                    _support_url = "https://oculusdesktop.com/help";
                 }
             }
 
@@ -56,7 +56,7 @@ public class Utils {
                 _os_name = Environment.get_os_info (GLib.OsInfoKey.NAME);
 
                 if (_os_name == null) {
-                    _os_name = "elementary OS";
+                    _os_name = "Oculus Desktop";
                 }
             }
 

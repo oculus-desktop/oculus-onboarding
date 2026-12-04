@@ -23,7 +23,7 @@ public class Onboarding.WelcomeView : AbstractOnboardingView {
                 _bug_url = Environment.get_os_info (GLib.OsInfoKey.BUG_REPORT_URL);
 
                 if (_bug_url == null) {
-                    _bug_url = "https://docs.elementary.io/contributor-guide/feedback/reporting-issues";
+                    _bug_url = "https://github.com/oculus-desktop/os-image/issues";
                 }
             }
 
@@ -38,7 +38,7 @@ public class Onboarding.WelcomeView : AbstractOnboardingView {
                 _documentation_url = Environment.get_os_info (GLib.OsInfoKey.DOCUMENTATION_URL);
 
                 if (_documentation_url == null) {
-                    _documentation_url = "https://elementary.io/docs/learning-the-basics";
+                    _documentation_url = "https://oculusdesktop.com/basics";
                 }
             }
 
@@ -53,7 +53,7 @@ public class Onboarding.WelcomeView : AbstractOnboardingView {
                 _website_url = Environment.get_os_info (GLib.OsInfoKey.HOME_URL);
 
                 if (_website_url == null) {
-                    _website_url = "https://elementary.io";
+                    _website_url = "https://oculusdesktop.com";
                 }
             }
 
@@ -69,7 +69,7 @@ public class Onboarding.WelcomeView : AbstractOnboardingView {
                 _support_url = Environment.get_os_info (GLib.OsInfoKey.SUPPORT_URL);
 
                 if (_support_url == null) {
-                    _support_url = "https://elementary.io/support";
+                    _support_url = "https://oculusdesktop.com/help";
                 }
             }
 
@@ -155,8 +155,8 @@ public class Onboarding.WelcomeView : AbstractOnboardingView {
         );
 
         var getinvolved_link = new LinkRow (
-            "https://elementary.io/get-involved",
-            _("Get Involved or Sponsor Us"),
+            "https://oculusdesktop.com/get-involved",
+            _("Get Involved"),
             "face-heart-symbolic",
             PINK
         );

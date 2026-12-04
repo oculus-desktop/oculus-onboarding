@@ -39,11 +39,9 @@
     <control>touch</control>
   </supports>
 
-  <url type="homepage">https://elementary.io/</url>
-  <url type="bugtracker">https://github.com/elementary/onboarding/issues</url>
-  <url type="donation">https://elementary.io/get-involved#funding</url>
-  <url type="help">https://github.com/elementary/onboarding/discussions</url>
-  <url type="translate">https://l10n.elementary.io/engage/installer/</url>
+  <url type="homepage">https://oculusdesktop.com/</url>
+  <url type="bugtracker">https://github.com/oculus-desktop/oculus-onboarding/issues</url>
+  <url type="help">https://oculusdesktop.com/help</url>
 
   <developer id="org.elementaryos">
     <name>elementary, Inc.</name>
