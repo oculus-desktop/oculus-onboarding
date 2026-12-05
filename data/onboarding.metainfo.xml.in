@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Copyright 2019-2023 elementary, Inc. <contact@elementary.io> -->
 <component type="desktop-application">
-  <id>io.elementary.onboarding</id>
-  <launchable type="desktop-id">io.elementary.onboarding.desktop</launchable>
-  <translation type="gettext">io.elementary.onboarding</translation>
+  <id>com.oculusdesktop.onboarding</id>
+  <launchable type="desktop-id">com.oculusdesktop.onboarding.desktop</launchable>
+  <translation type="gettext">com.oculusdesktop.onboarding</translation>
   <compulsory_for_desktop>Pantheon</compulsory_for_desktop>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0+</project_license>
@@ -27,7 +27,7 @@
   <content_rating type="oars-1.1" />
 
   <provides>
-    <binary>io.elementary.onboarding</binary>
+    <binary>com.oculusdesktop.onboarding</binary>
   </provides>
 
   <recommends>
@@ -49,6 +49,11 @@
   <project_group>Oculus Desktop</project_group>
 
   <releases>
+    <release version="27.0" date="2026-12-05" urgency="medium">
+      <description>
+        <p>Part of Oculus Desktop 27.0.</p>
+      </description>
+    </release>
     <release version="8.1.0" date="2026-04-03" urgency="medium">
       <description>
         <ul>

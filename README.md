@@ -25,4 +25,4 @@ To install, use `ninja install`
 
 Launch Onboarding with:
 
-    io.elementary.onboarding
+    com.oculusdesktop.onboarding

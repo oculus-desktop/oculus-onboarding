@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/io/elementary/onboarding">
+  <gresource prefix="/com/oculusdesktop/onboarding">
     <file compressed="true">Application.css</file>
     <file compressed="true" preprocess="xml-stripblanks">appearance-default.svg</file>
     <file compressed="true" preprocess="xml-stripblanks">appearance-dark.svg</file>
     <file compressed="true" preprocess="xml-stripblanks">appearance-scheduled.svg</file>
   </gresource>
-  <gresource prefix="/io/elementary/onboarding/icons">
+  <gresource prefix="/com/oculusdesktop/onboarding/icons">
     <file alias="scalable/categories/clicking-symbolic.svg" compressed="true" preprocess="xml-stripblanks">icons/clicking.svg</file>
     <file alias="scalable/categories/quick-settings-symbolic.svg" compressed="true" preprocess="xml-stripblanks">icons/quick-settings.svg</file>
 

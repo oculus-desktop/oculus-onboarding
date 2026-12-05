@@ -132,14 +132,14 @@ public class Onboarding.StyleView : AbstractOnboardingView {
                 """
                 .prefer-default {
                     background-image:
-                        url("resource:///io/elementary/onboarding/appearance-default.svg"),
+                        url("resource:///com/oculusdesktop/onboarding/appearance-default.svg"),
                         url("%s");
                 }
 
                 .prefer-dark {
                     background-size: 86px 64px, cover, cover;
                     background-image:
-                        url("resource:///io/elementary/onboarding/appearance-dark.svg"),
+                        url("resource:///com/oculusdesktop/onboarding/appearance-dark.svg"),
                         linear-gradient(
                             to bottom,
                             color-mix(in srgb, black 45%, transparent),
@@ -150,7 +150,7 @@ public class Onboarding.StyleView : AbstractOnboardingView {
 
                 .prefer-scheduled {
                     background-image:
-                        url("resource:///io/elementary/onboarding/appearance-scheduled.svg"),
+                        url("resource:///com/oculusdesktop/onboarding/appearance-scheduled.svg"),
                         linear-gradient(
                             120deg,
                             transparent 50%,

@@ -26,7 +26,7 @@ public class Onboarding.AppCenterView : AbstractOnboardingView {
     }
 
     construct {
-        var appcenter_image = new Gtk.Image.from_icon_name ("io.elementary.appcenter") {
+        var appcenter_image = new Gtk.Image.from_icon_name ("com.oculusdesktop.software") {
             icon_size = Gtk.IconSize.LARGE
         };
 
@@ -50,7 +50,7 @@ public class Onboarding.AppCenterView : AbstractOnboardingView {
 
         appcenter_button.clicked.connect (() => {
             try {
-                var appcenter = new DesktopAppInfo ("io.elementary.appcenter.desktop");
+                var appcenter = new DesktopAppInfo ("com.oculusdesktop.software.desktop");
                 appcenter.launch (null, null);
             } catch (Error e) {
                 critical (e.message);

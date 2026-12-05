@@ -43,7 +43,7 @@ desktop-preview {
 desktop-preview.prefer-default {
     background-color: white;
     background-image:
-        url("resource:///io/elementary/onboarding/appearance-default.svg"),
+        url("resource:///com/oculusdesktop/onboarding/appearance-default.svg"),
         linear-gradient(
             to bottom,
             color-mix(in srgb, var(--accent-color-300) 10%, transparent),
@@ -54,7 +54,7 @@ desktop-preview.prefer-default {
 desktop-preview.prefer-dark {
     background-color: var(--BLACK-400);
     background-image:
-        url("resource:///io/elementary/onboarding/appearance-dark.svg"),
+        url("resource:///com/oculusdesktop/onboarding/appearance-dark.svg"),
         linear-gradient(
             to bottom,
             color-mix(in srgb, var(--accent-color-300) 10%, transparent),
@@ -65,7 +65,7 @@ desktop-preview.prefer-dark {
 desktop-preview.prefer-scheduled {
     background-size: 86px 64px, cover, cover;
     background-image:
-        url("resource:///io/elementary/onboarding/appearance-scheduled.svg"),
+        url("resource:///com/oculusdesktop/onboarding/appearance-scheduled.svg"),
         linear-gradient(
             to bottom,
             color-mix(in srgb, var(--accent-color-300) 10%, transparent),

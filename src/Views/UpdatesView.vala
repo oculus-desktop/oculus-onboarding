@@ -21,7 +21,7 @@ public class Onboarding.UpdatesView : AbstractOnboardingView {
         };
 
         var appcenter_box = new Granite.Box (HORIZONTAL, HALF);
-        appcenter_box.append (new Gtk.Image.from_icon_name ("io.elementary.appcenter") { icon_size = LARGE });
+        appcenter_box.append (new Gtk.Image.from_icon_name ("com.oculusdesktop.software") { icon_size = LARGE });
         appcenter_box.append (appcenter_label);
         appcenter_box.set_parent (appcenter_check);
 
@@ -33,7 +33,7 @@ public class Onboarding.UpdatesView : AbstractOnboardingView {
         };
 
         var system_box = new Granite.Box (HORIZONTAL, HALF);
-        system_box.append (new Gtk.Image.from_icon_name ("io.elementary.settings") { icon_size = LARGE });
+        system_box.append (new Gtk.Image.from_icon_name ("com.oculusdesktop.settings") { icon_size = LARGE });
         system_box.append (system_label);
         system_box.set_parent (system_check);
 

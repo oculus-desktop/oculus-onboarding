@@ -28,7 +28,7 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
     public MainWindow () {
         Object (
             deletable: false,
-            icon_name: "io.elementary.onboarding",
+            icon_name: "com.oculusdesktop.onboarding",
             title: _("Set up %s").printf (Utils.os_name)
         );
     }
@@ -92,7 +92,7 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
             pages.append (onlineaccounts_view);
         }
 
-        if (Environment.find_program_in_path ("io.elementary.appcenter") != null) {
+        if (Environment.find_program_in_path ("com.oculusdesktop.software") != null) {
             if (!("appcenter" in viewed)) {
                 var appcenter_view = new AppCenterView ();
                 pages.append (appcenter_view);

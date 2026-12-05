@@ -1,7 +1,7 @@
 project(
-    'io.elementary.onboarding',
+    'com.oculusdesktop.onboarding',
     'vala', 'c',
-    version: '8.1.0',
+    version: '27.0',
     meson_version: '>= 0.57'
 )
 

@@ -1,8 +1,8 @@
 [Desktop Entry]
 Name=Welcome
 Comment=Change common settings on first-run
-Exec=io.elementary.onboarding
-Icon=io.elementary.onboarding
+Exec=com.oculusdesktop.onboarding
+Icon=com.oculusdesktop.onboarding
 OnlyShowIn=Pantheon;
 Terminal=false
 Type=Application
