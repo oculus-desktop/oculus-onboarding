@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2026-02-15 15:55+0000\n"
 "Last-Translator: Ihor Hordiichuk <igor_ck@outlook.com>\n"
 "Language-Team: Ukrainian <https://l10n.elementaryos.org/projects/installer/"
@@ -42,27 +42,16 @@ msgid "Get Started"
 msgstr "Почати користуватися"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Завантажуйте потрібні вам застосунки з Центру застосунків або завантажуйте "
-"застосунки Flatpak з альтернативних крамниць."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Завантаження застосунків"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+msgid "Browse and install apps in Software"
 msgstr ""
-"Отримуйте застосунки, створені для elementary OS і перевірені elementary в "
-"Центрі застосунків"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr ""
-"Завантажуйте застосунки з альтернативних крамниць застосунків, як-от Flathub"
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -265,18 +254,15 @@ msgid "Automatic Updates"
 msgstr "Автооновлення"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "Безплатні й придбані застосунки"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "Автооновлення"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr "Застосунки, випробувані безплатно не оновлюватимуться автоматично"
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "Операційна система"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "Встановиться після перезапуску пристрою"
 
@@ -309,8 +295,36 @@ msgid "Our Website"
 msgstr "Наш вебсайт"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr "Долучитися або підтримати нас"
+#, fuzzy
+msgid "Get Involved"
+msgstr "Долучитися…"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Завантажуйте потрібні вам застосунки з Центру застосунків або "
+#~ "завантажуйте застосунки Flatpak з альтернативних крамниць."
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "Отримуйте застосунки, створені для elementary OS і перевірені elementary "
+#~ "в Центрі застосунків"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr ""
+#~ "Завантажуйте застосунки з альтернативних крамниць застосунків, як-от "
+#~ "Flathub"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "Безплатні й придбані застосунки"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr "Застосунки, випробувані безплатно не оновлюватимуться автоматично"
+
+#~ msgid "Get Involved or Sponsor Us"
+#~ msgstr "Долучитися або підтримати нас"
 
 #~ msgid "Blueberry"
 #~ msgstr "Чорничний"
@@ -353,9 +367,6 @@ msgstr "Долучитися або підтримати нас"
 
 #~ msgid "Community Support…"
 #~ msgstr "Підтримка спільноти…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "Долучитися…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "

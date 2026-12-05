@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2026-04-19 04:55+0000\n"
 "Last-Translator: NorwayFun <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.elementaryos.org/projects/installer/"
@@ -41,9 +41,7 @@ msgid "Get Started"
 msgstr "დაწყება"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
 
 #: src/Views/AppCenterView.vala:24
@@ -51,12 +49,8 @@ msgid "Get Some Apps"
 msgstr "დააყენეთ რამდენიმე აპი"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+msgid "Browse and install apps in Software"
 msgstr ""
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr "აპების დაყენება სხვა მაღაზიებიდან, როგორიცაა, მაგ: Flathub"
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -239,18 +233,15 @@ msgid "Automatic Updates"
 msgstr "ავტომატური განახლებები"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "უფასო და შეძენილი აპები"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "ავტომატური განახლებები"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr "აპები, რომლებიც საცდელად დააყენეთ, ავტომატურად არ განახლდება"
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "ოპერაციული სისტემა"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "დადგება, როცა ამ მოწყობილობის გადატვირთვას აირჩევთ"
 
@@ -281,8 +272,21 @@ msgid "Our Website"
 msgstr "ჩვენი ვებგვერდი"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr "ჩაერთეთ ან დაგვასპონსორეთ"
+#, fuzzy
+msgid "Get Involved"
+msgstr "შემოგვიერთდით…"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr "აპების დაყენება სხვა მაღაზიებიდან, როგორიცაა, მაგ: Flathub"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "უფასო და შეძენილი აპები"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr "აპები, რომლებიც საცდელად დააყენეთ, ავტომატურად არ განახლდება"
+
+#~ msgid "Get Involved or Sponsor Us"
+#~ msgstr "ჩაერთეთ ან დაგვასპონსორეთ"
 
 #~ msgid "Blueberry"
 #~ msgstr "მოცვი"
@@ -325,9 +329,6 @@ msgstr "ჩაერთეთ ან დაგვასპონსორეთ"
 
 #~ msgid "Community Support…"
 #~ msgstr "საზგადოების მხარდაჭერა…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "შემოგვიერთდით…"
 
 #~ msgid "Major Known Issues"
 #~ msgstr "დიდი შეცდომების მქონე"

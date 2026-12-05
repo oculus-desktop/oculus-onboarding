@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2019-08-26 21:22+0000\n"
 "Last-Translator: Moo <hazap@hotmail.com>\n"
 "Language-Team: Lithuanian <https://l10n.elementary.io/projects/installer/"
@@ -43,33 +43,15 @@ msgid "Get Started"
 msgstr "Darbo pradžia"
 
 #: src/Views/AppCenterView.vala:22
-#, fuzzy
-#| msgid ""
-#| "Get the apps you need on AppCenter. Curated apps are made for elementary "
-#| "OS and reviewed by elementary."
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Gaukite jums reikiamas programas Programų centre. Kuruojamos programos yra "
-"sukurtos elementary OS ir peržiūrimos elementary."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Gauti programas"
 
 #: src/Views/AppCenterView.vala:33
-#, fuzzy
-#| msgid ""
-#| "Get the apps you need on AppCenter. Curated apps are made for elementary "
-#| "OS and reviewed by elementary."
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
-msgstr ""
-"Gaukite jums reikiamas programas Programų centre. Kuruojamos programos yra "
-"sukurtos elementary OS ir peržiūrimos elementary."
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
+msgid "Browse and install apps in Software"
 msgstr ""
 
 #: src/Views/EarlyAccessView.vala:13
@@ -141,9 +123,6 @@ msgstr ""
 
 #: src/Views/HouseKeepingView.vala:22
 #, fuzzy, c-format
-#| msgid ""
-#| "Old files can be automatically deleted after %u days to save space and "
-#| "help protect your privacy."
 msgid ""
 "Old files can be automatically deleted after %u day to save space and help "
 "protect your privacy."
@@ -168,25 +147,21 @@ msgstr "Namų ūkis"
 #: src/Views/HouseKeepingView.vala:64 src/Views/HouseKeepingView.vala:80
 #: src/Views/HouseKeepingView.vala:96
 #, fuzzy
-#| msgid "Automatically Delete:"
 msgid "Automatically Delete"
 msgstr "Automatiškai ištrinti:"
 
 #: src/Views/HouseKeepingView.vala:40
 #, fuzzy
-#| msgid "Temporary files"
 msgid "Old temporary files"
 msgstr "Laikinuosius failus"
 
 #: src/Views/HouseKeepingView.vala:56
 #, fuzzy
-#| msgid "Trashed files"
 msgid "Downloaded files"
 msgstr "Failus šiukšlinėje"
 
 #: src/Views/HouseKeepingView.vala:72
 #, fuzzy
-#| msgid "Trashed files"
 msgid "Screenshot files"
 msgstr "Failus šiukšlinėje"
 
@@ -271,23 +246,19 @@ msgstr ""
 
 #: src/Views/UpdatesView.vala:12
 #, fuzzy
-#| msgid "Automatically Delete:"
 msgid "Automatic Updates"
 msgstr "Automatiškai ištrinti:"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr ""
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "Automatiškai ištrinti:"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr ""
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr ""
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr ""
 
@@ -297,15 +268,11 @@ msgstr "Kas naujo"
 
 #: src/Views/WelcomeView.vala:88
 #, fuzzy
-#| msgid "Welcome to %s!"
 msgid "Welcome!"
 msgstr "Sveiki atvykę į %s!"
 
 #: src/Views/WelcomeView.vala:94
 #, fuzzy
-#| msgid ""
-#| "Continue to set up some useful features. Visit the links below for more "
-#| "information about %s."
 msgid ""
 "Continue to set up some useful features. Visit the links below for more help "
 "with getting started."
@@ -315,7 +282,6 @@ msgstr ""
 
 #: src/Views/WelcomeView.vala:138
 #, fuzzy
-#| msgid "Basics Guide…"
 msgid "Basics Guide"
 msgstr "Susipažinimas su pagrindais…"
 
@@ -328,17 +294,36 @@ msgid "Our Website"
 msgstr ""
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr ""
+#, fuzzy
+msgid "Get Involved"
+msgstr "Įsitraukite…"
+
+#, fuzzy
+#~| msgid ""
+#~| "Get the apps you need on AppCenter. Curated apps are made for elementary "
+#~| "OS and reviewed by elementary."
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Gaukite jums reikiamas programas Programų centre. Kuruojamos programos "
+#~ "yra sukurtos elementary OS ir peržiūrimos elementary."
+
+#, fuzzy
+#~| msgid ""
+#~| "Get the apps you need on AppCenter. Curated apps are made for elementary "
+#~| "OS and reviewed by elementary."
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "Gaukite jums reikiamas programas Programų centre. Kuruojamos programos "
+#~ "yra sukurtos elementary OS ir peržiūrimos elementary."
 
 #~ msgid "Open System Settings…"
 #~ msgstr "Atverti sistemos nustatymus…"
 
 #~ msgid "Community Support…"
 #~ msgstr "Bendruomenės palaikymas…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "Įsitraukite…"
 
 #, fuzzy
 #~ msgid ""

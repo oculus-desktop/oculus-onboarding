@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2026-02-06 22:55+0000\n"
 "Last-Translator: David M <rbndavid@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.elementaryos.org/projects/installer/"
@@ -41,27 +41,16 @@ msgid "Get Started"
 msgstr "Comenceu"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Obtingueu les aplicacions que necessiteu al Centre d'aplicacions o carregueu "
-"les aplicacions de Flatpak de botigues alternatives."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Obtingueu algunes aplicacions"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+msgid "Browse and install apps in Software"
 msgstr ""
-"Obtingueu aplicacions creades per a l'elementary i revisades per l'equip "
-"d'elementary al Centre d'aplicacions"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr ""
-"Carregueu aplicacions de botigues d'aplicacions alternatives com ara Flathub"
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -262,20 +251,15 @@ msgid "Automatic Updates"
 msgstr "Actualitzacions automàtiques"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "Aplicacions gratuïtes i de pagament"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "Actualitzacions automàtiques"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr ""
-"Les aplicacions de pagament en fase de prova no s'actualitzaran "
-"automàticament."
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "Sistema operatiu"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "S'instal·larà quan trieu reiniciar aquest dispositiu."
 
@@ -308,8 +292,38 @@ msgid "Our Website"
 msgstr "El nostre lloc web"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr "Involucreu-vos-hi o patrocineu-nos"
+#, fuzzy
+msgid "Get Involved"
+msgstr "Participeu-hi…"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Obtingueu les aplicacions que necessiteu al Centre d'aplicacions o "
+#~ "carregueu les aplicacions de Flatpak de botigues alternatives."
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "Obtingueu aplicacions creades per a l'elementary i revisades per l'equip "
+#~ "d'elementary al Centre d'aplicacions"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr ""
+#~ "Carregueu aplicacions de botigues d'aplicacions alternatives com ara "
+#~ "Flathub"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "Aplicacions gratuïtes i de pagament"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr ""
+#~ "Les aplicacions de pagament en fase de prova no s'actualitzaran "
+#~ "automàticament."
+
+#~ msgid "Get Involved or Sponsor Us"
+#~ msgstr "Involucreu-vos-hi o patrocineu-nos"
 
 #~ msgid "Blueberry"
 #~ msgstr "Nabiu"
@@ -352,9 +366,6 @@ msgstr "Involucreu-vos-hi o patrocineu-nos"
 
 #~ msgid "Community Support…"
 #~ msgstr "Suport de la comunitat…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "Participeu-hi…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "

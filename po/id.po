@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2023-06-04 16:07+0000\n"
 "Last-Translator: Faisal Rachmadin "
 "<frachmadin@users.noreply.l10n.elementary.io>\n"
@@ -42,26 +42,16 @@ msgid "Get Started"
 msgstr "Mulai"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Dapatkan aplikasi yang Anda butuhkan di AppCenter atau muat samping aplikasi "
-"Flatpak dari toko alternatif."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Dapatkan Beberapa Aplikasi"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+msgid "Browse and install apps in Software"
 msgstr ""
-"Dapatkan aplikasi yang dibuat untuk elementary OS dan ditinjau oleh "
-"elementary di AppCenter"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr "Muat samping aplikasi dari toko aplikasi alternatif seperti Flathub"
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -150,7 +140,6 @@ msgstr "Pembenahan"
 #: src/Views/HouseKeepingView.vala:64 src/Views/HouseKeepingView.vala:80
 #: src/Views/HouseKeepingView.vala:96
 #, fuzzy
-#| msgid "Automatically Delete:"
 msgid "Automatically Delete"
 msgstr "Otomatis Hapus:"
 
@@ -257,19 +246,14 @@ msgstr "Pembaruan Otomatis"
 
 #: src/Views/UpdatesView.vala:19
 #, fuzzy
-#| msgid "Free & Paid Apps:"
-msgid "Free & Purchased Apps"
-msgstr "Aplikasi Gratis & Berbayar:"
+msgid "Automatically Update Apps"
+msgstr "Pembaruan Otomatis"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr ""
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr ""
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr ""
 
@@ -291,7 +275,6 @@ msgstr ""
 
 #: src/Views/WelcomeView.vala:138
 #, fuzzy
-#| msgid "Basics Guide…"
 msgid "Basics Guide"
 msgstr "Panduan Dasar…"
 
@@ -304,8 +287,30 @@ msgid "Our Website"
 msgstr ""
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr ""
+#, fuzzy
+msgid "Get Involved"
+msgstr "Ikut Terlibat…"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Dapatkan aplikasi yang Anda butuhkan di AppCenter atau muat samping "
+#~ "aplikasi Flatpak dari toko alternatif."
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "Dapatkan aplikasi yang dibuat untuk elementary OS dan ditinjau oleh "
+#~ "elementary di AppCenter"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr "Muat samping aplikasi dari toko aplikasi alternatif seperti Flathub"
+
+#, fuzzy
+#~| msgid "Free & Paid Apps:"
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "Aplikasi Gratis & Berbayar:"
 
 #~ msgid "Blueberry"
 #~ msgstr "Blueberi"
@@ -345,6 +350,3 @@ msgstr ""
 
 #~ msgid "Community Support…"
 #~ msgstr "Dukungan Komunitas…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "Ikut Terlibat…"

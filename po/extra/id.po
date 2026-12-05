@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2023-05-12 16:06+0000\n"
 "Last-Translator: Faisal Rachmadin "
 "<frachmadin@users.noreply.l10n.elementary.io>\n"
@@ -30,71 +30,43 @@ msgstr "Selamat Datang"
 msgid "Change common settings on first-run"
 msgstr "Ubah pengaturan umum saat pertama kali dijalankan"
 
-#: data/onboarding.metainfo.xml.in:49
-msgid "elementary, Inc."
-msgstr "elementary, Inc."
-
-#: data/onboarding.metainfo.xml.in:58 data/onboarding.metainfo.xml.in:69
-#: data/onboarding.metainfo.xml.in:80 data/onboarding.metainfo.xml.in:88
-#: data/onboarding.metainfo.xml.in:101 data/onboarding.metainfo.xml.in:111
-#: data/onboarding.metainfo.xml.in:123 data/onboarding.metainfo.xml.in:140
-#: data/onboarding.metainfo.xml.in:151 data/onboarding.metainfo.xml.in:162
-msgid "Updated translations"
-msgstr "Terjemahan yang diperbarui"
-
-#: data/onboarding.metainfo.xml.in:99
-msgid "Add back button"
+#: data/onboarding.metainfo.xml.in:15
+msgid "Based on upstream work by elementary, Inc."
 msgstr ""
 
-#: data/onboarding.metainfo.xml.in:100
-msgid "Redesign links to match System Settings"
-msgstr ""
+#~ msgid "elementary, Inc."
+#~ msgstr "elementary, Inc."
 
-#: data/onboarding.metainfo.xml.in:109
-msgid "UpdatesView: add OS updates"
-msgstr ""
+#~ msgid "Updated translations"
+#~ msgstr "Terjemahan yang diperbarui"
 
-#: data/onboarding.metainfo.xml.in:110
-msgid "Improve screenreader support"
-msgstr ""
+#~ msgid "Redesigned app icon"
+#~ msgstr "Ikon aplikasi yang didesain ulang"
 
-#: data/onboarding.metainfo.xml.in:122
-msgid "Use the current wallpaper in the \"Choose your look\" view"
-msgstr ""
+#~ msgid ""
+#~ "Generate a main page icon using the default wallpaper and accent color"
+#~ msgstr ""
+#~ "Buat ikon halaman utama menggunakan wallpaper bawaan dan warna aksen"
 
-#: data/onboarding.metainfo.xml.in:135
-msgid "Redesigned app icon"
-msgstr "Ikon aplikasi yang didesain ulang"
+#~ msgid "Use bolder typography"
+#~ msgstr "Gunakan tipografi yang lebih tebal"
 
-#: data/onboarding.metainfo.xml.in:136
-msgid "Generate a main page icon using the default wallpaper and accent color"
-msgstr "Buat ikon halaman utama menggunakan wallpaper bawaan dan warna aksen"
+#~ msgid "Redesign app page to better explain sideloading and alt stores"
+#~ msgstr ""
+#~ "Mendesain ulang halaman aplikasi untuk menjelaskan pemuatan ulang dan "
+#~ "toko alternatif dengan lebih baik"
 
-#: data/onboarding.metainfo.xml.in:137
-msgid "Use bolder typography"
-msgstr "Gunakan tipografi yang lebih tebal"
+#~ msgid "Always warn about Early Access builds"
+#~ msgstr "Selalu peringatkan tentang build Akses Awal"
 
-#: data/onboarding.metainfo.xml.in:138
-msgid "Redesign app page to better explain sideloading and alt stores"
-msgstr ""
-"Mendesain ulang halaman aplikasi untuk menjelaskan pemuatan ulang dan toko "
-"alternatif dengan lebih baik"
+#~ msgid "Add Automatic Updates view"
+#~ msgstr "Menambahkan tampilan Pembaruan Otomatis"
 
-#: data/onboarding.metainfo.xml.in:139
-msgid "Always warn about Early Access builds"
-msgstr "Selalu peringatkan tentang build Akses Awal"
+#~ msgid "Add Sunset to Sunrise to Style View"
+#~ msgstr "Tambahkan Matahari Terbenam ke Matahari Terbit ke Tampilan Gaya"
 
-#: data/onboarding.metainfo.xml.in:159
-msgid "Add Automatic Updates view"
-msgstr "Menambahkan tampilan Pembaruan Otomatis"
-
-#: data/onboarding.metainfo.xml.in:160
-msgid "Add Sunset to Sunrise to Style View"
-msgstr "Tambahkan Matahari Terbenam ke Matahari Terbit ke Tampilan Gaya"
-
-#: data/onboarding.metainfo.xml.in:161
-msgid "Update for OS 7 and Gtk 4"
-msgstr "Pembaruan untuk OS 7 dan Gtk 4"
+#~ msgid "Update for OS 7 and Gtk 4"
+#~ msgstr "Pembaruan untuk OS 7 dan Gtk 4"
 
 #~ msgid "Redesign Housekeeping and add Downloads option"
 #~ msgstr "Desain Ulang Housekeeping dan tambahkan opsi Unduhan"

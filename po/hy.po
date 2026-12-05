@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2026-11-27 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/installer/"
@@ -41,28 +41,16 @@ msgid "Get Started"
 msgstr "Սկսել"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Ձեռք բերեք Ձեզ անհրաժեշտ հավելվածները AppCenter-ից կամ ինքնուրույն տեղադրեք "
-"Flatpak հավելվածներ այլընտրանքային խանութներից։"
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Ձեռք բերեք հավելվածներ"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+msgid "Browse and install apps in Software"
 msgstr ""
-"AppCenter-ից ձեռք բերեք elementary OS-ի համար ստեղծված և elementary-ի կողմից "
-"ստուգված հավելվածներ"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr ""
-"Ինքնուրույն տեղադրեք հավելվածներ այլընտրանքային խանութներից, օրինակ՝ Flathub-"
-"ից"
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -263,18 +251,15 @@ msgid "Automatic Updates"
 msgstr "Ավտոմատ թարմացումներ"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "Անվճար և գնված հավելվածներ"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "Ավտոմատ թարմացումներ"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr "Անվճար փորձարկվող հավելվածներն ավտոմատ չեն թարմացվի"
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "Օպերացիոն համակարգ"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "Կտեղադրվի, երբ ընտրեք վերագործարկել այս սարքը"
 
@@ -307,5 +292,30 @@ msgid "Our Website"
 msgstr "Մեր կայքը"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
+#, fuzzy
+msgid "Get Involved"
 msgstr "Միացեք նախագծին կամ հովանավորեք մեզ"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Ձեռք բերեք Ձեզ անհրաժեշտ հավելվածները AppCenter-ից կամ ինքնուրույն "
+#~ "տեղադրեք Flatpak հավելվածներ այլընտրանքային խանութներից։"
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "AppCenter-ից ձեռք բերեք elementary OS-ի համար ստեղծված և elementary-ի "
+#~ "կողմից ստուգված հավելվածներ"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr ""
+#~ "Ինքնուրույն տեղադրեք հավելվածներ այլընտրանքային խանութներից, օրինակ՝ "
+#~ "Flathub-ից"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "Անվճար և գնված հավելվածներ"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr "Անվճար փորձարկվող հավելվածներն ավտոմատ չեն թարմացվի"

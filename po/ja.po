@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2026-10-12 08:03+0000\n"
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.elementaryos.org/projects/installer/"
@@ -41,28 +41,16 @@ msgid "Get Started"
 msgstr "使い始める"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"AppCenter から必要なアプリを入手したり、サードパーティのリモートリポジトリか"
-"ら Flatpak アプリをサイドロードしたりできます。"
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "アプリを入手"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+msgid "Browse and install apps in Software"
 msgstr ""
-"AppCenter から入手可能なアプリは、elementary OS 向けに開発されており、"
-"elementary によって審査済みです"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr ""
-"Flathub など、サードパーティのリモートリポジトリからアプリをサイドロードする"
-"こともできます"
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -257,18 +245,15 @@ msgid "Automatic Updates"
 msgstr "自動アップデート"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "無料アプリと購入済みアプリ"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "自動アップデート"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr "無料試用中のアプリは自動的にアップデートされません"
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "オペレーティングシステム"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "このデバイスを再起動した時にインストールされます"
 
@@ -301,8 +286,36 @@ msgid "Our Website"
 msgstr "公式ウェブサイト"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr "開発に参加、またはスポンサーになる"
+#, fuzzy
+msgid "Get Involved"
+msgstr "開発に参加…"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "AppCenter から必要なアプリを入手したり、サードパーティのリモートリポジトリ"
+#~ "から Flatpak アプリをサイドロードしたりできます。"
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "AppCenter から入手可能なアプリは、elementary OS 向けに開発されており、"
+#~ "elementary によって審査済みです"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr ""
+#~ "Flathub など、サードパーティのリモートリポジトリからアプリをサイドロードす"
+#~ "ることもできます"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "無料アプリと購入済みアプリ"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr "無料試用中のアプリは自動的にアップデートされません"
+
+#~ msgid "Get Involved or Sponsor Us"
+#~ msgstr "開発に参加、またはスポンサーになる"
 
 #~ msgid "Blueberry"
 #~ msgstr "ブルーベリー"
@@ -345,9 +358,6 @@ msgstr "開発に参加、またはスポンサーになる"
 
 #~ msgid "Community Support…"
 #~ msgstr "コミュニティサポート…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "開発に参加…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "

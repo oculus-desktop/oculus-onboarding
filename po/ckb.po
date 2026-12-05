@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2022-09-10 12:23+0000\n"
 "Last-Translator: Aga Ismael <agaesmaeel@gmail.com>\n"
 "Language-Team: Kurdish (Central) <https://l10n.elementary.io/projects/"
@@ -41,35 +41,15 @@ msgid "Get Started"
 msgstr "دەستپێکردن"
 
 #: src/Views/AppCenterView.vala:22
-#, fuzzy
-#| msgid ""
-#| "Get the apps you need on AppCenter. Curated apps are made for elementary "
-#| "OS and reviewed by elementary."
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"ئەو ئەپانەی کە پێویستت پێیانە لە کۆگای ئەپ بەدەستیان بهێنە. ئەپە "
-"چارەکراوەکان بۆ سیستەمی کارپێکردنی ئێلیمێنتری دروست دەکرێن و لەلایەن "
-"ئێلیمێنترییەوە پێداچوونەوەیان بۆ دەکرێت."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "هەنێک ئەپ دامەزرێنە"
 
 #: src/Views/AppCenterView.vala:33
-#, fuzzy
-#| msgid ""
-#| "Get the apps you need on AppCenter. Curated apps are made for elementary "
-#| "OS and reviewed by elementary."
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
-msgstr ""
-"ئەو ئەپانەی کە پێویستت پێیانە لە کۆگای ئەپ بەدەستیان بهێنە. ئەپە "
-"چارەکراوەکان بۆ سیستەمی کارپێکردنی ئێلیمێنتری دروست دەکرێن و لەلایەن "
-"ئێلیمێنترییەوە پێداچوونەوەیان بۆ دەکرێت."
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
+msgid "Browse and install apps in Software"
 msgstr ""
 
 #: src/Views/EarlyAccessView.vala:13
@@ -141,9 +121,6 @@ msgstr ""
 
 #: src/Views/HouseKeepingView.vala:22
 #, fuzzy, c-format
-#| msgid ""
-#| "Old files can be automatically deleted after %u days to save space and "
-#| "help protect your privacy."
 msgid ""
 "Old files can be automatically deleted after %u day to save space and help "
 "protect your privacy."
@@ -165,7 +142,6 @@ msgstr "ماڵداری"
 #: src/Views/HouseKeepingView.vala:64 src/Views/HouseKeepingView.vala:80
 #: src/Views/HouseKeepingView.vala:96
 #, fuzzy
-#| msgid "Automatically Delete:"
 msgid "Automatically Delete"
 msgstr "سڕینەوەی خۆکار:"
 
@@ -179,7 +155,6 @@ msgstr "پەڕگە داگیراوەکان"
 
 #: src/Views/HouseKeepingView.vala:72
 #, fuzzy
-#| msgid "Trashed files"
 msgid "Screenshot files"
 msgstr "پەڕگەکانی ناو تەنەکە"
 
@@ -274,19 +249,14 @@ msgstr "بەڕۆژبوونەوە خۆکارەکان"
 
 #: src/Views/UpdatesView.vala:19
 #, fuzzy
-#| msgid "Free & Paid Apps:"
-msgid "Free & Purchased Apps"
-msgstr "ئەپی خۆڕایی & بەپارە:"
+msgid "Automatically Update Apps"
+msgstr "بەڕۆژبوونەوە خۆکارەکان"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr ""
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr ""
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr ""
 
@@ -296,15 +266,11 @@ msgstr "چی نوێیە"
 
 #: src/Views/WelcomeView.vala:88
 #, fuzzy
-#| msgid "Welcome to %s!"
 msgid "Welcome!"
 msgstr "بەخێربێت بۆ %s!"
 
 #: src/Views/WelcomeView.vala:94
 #, fuzzy
-#| msgid ""
-#| "Continue to set up some useful features. Visit the links below for more "
-#| "information about %s."
 msgid ""
 "Continue to set up some useful features. Visit the links below for more help "
 "with getting started."
@@ -314,7 +280,6 @@ msgstr ""
 
 #: src/Views/WelcomeView.vala:138
 #, fuzzy
-#| msgid "Basics Guide…"
 msgid "Basics Guide"
 msgstr "ڕێنماییە سەرەتاییەکان…"
 
@@ -327,8 +292,37 @@ msgid "Our Website"
 msgstr ""
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr ""
+#, fuzzy
+msgid "Get Involved"
+msgstr "بەشداریکردن…"
+
+#, fuzzy
+#~| msgid ""
+#~| "Get the apps you need on AppCenter. Curated apps are made for elementary "
+#~| "OS and reviewed by elementary."
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "ئەو ئەپانەی کە پێویستت پێیانە لە کۆگای ئەپ بەدەستیان بهێنە. ئەپە "
+#~ "چارەکراوەکان بۆ سیستەمی کارپێکردنی ئێلیمێنتری دروست دەکرێن و لەلایەن "
+#~ "ئێلیمێنترییەوە پێداچوونەوەیان بۆ دەکرێت."
+
+#, fuzzy
+#~| msgid ""
+#~| "Get the apps you need on AppCenter. Curated apps are made for elementary "
+#~| "OS and reviewed by elementary."
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "ئەو ئەپانەی کە پێویستت پێیانە لە کۆگای ئەپ بەدەستیان بهێنە. ئەپە "
+#~ "چارەکراوەکان بۆ سیستەمی کارپێکردنی ئێلیمێنتری دروست دەکرێن و لەلایەن "
+#~ "ئێلیمێنترییەوە پێداچوونەوەیان بۆ دەکرێت."
+
+#, fuzzy
+#~| msgid "Free & Paid Apps:"
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "ئەپی خۆڕایی & بەپارە:"
 
 #~ msgid "Blueberry"
 #~ msgstr "بلوبێری"
@@ -365,9 +359,6 @@ msgstr ""
 
 #~ msgid "Community Support…"
 #~ msgstr "کۆمەڵگەی پاڵپشتی…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "بەشداریکردن…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "

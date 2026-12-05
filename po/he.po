@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2024-09-14 21:16+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <https://l10n.elementary.io/projects/installer/"
@@ -41,26 +41,16 @@ msgid "Get Started"
 msgstr "מאיפה מתחילים"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"ניתן לקבל את היישומים שמעניין אותך במרכז היישומים או לטעון יישומי Flatpak "
-"מהצד דרך חנויות חלופיות."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "התקנת יישומים"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+msgid "Browse and install apps in Software"
 msgstr ""
-"קבלת יישומים שנוצרו עבור elementary OS ונבדקו על ידי elementary בחנות "
-"היישומים"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr "טעינה של יישומים מהצד דרך חנויות יישומים חלופיות כגון Flathub"
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -254,18 +244,15 @@ msgid "Automatic Updates"
 msgstr "עדכונים אוטומטיים"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "יישומונים בחינם ובתשלום"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "עדכונים אוטומטיים"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr "יישומים לניסוי בחינם לא יתעדכנו אוטומטית"
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "מערכת הפעלה"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "יותקן לאחר הפעלת המכשיר הזה מחדש"
 
@@ -298,8 +285,34 @@ msgid "Our Website"
 msgstr "האתר שלנו"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr "השתתפות או מימון"
+#, fuzzy
+msgid "Get Involved"
+msgstr "השתתפות במיזם…"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "ניתן לקבל את היישומים שמעניין אותך במרכז היישומים או לטעון יישומי Flatpak "
+#~ "מהצד דרך חנויות חלופיות."
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "קבלת יישומים שנוצרו עבור elementary OS ונבדקו על ידי elementary בחנות "
+#~ "היישומים"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr "טעינה של יישומים מהצד דרך חנויות יישומים חלופיות כגון Flathub"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "יישומונים בחינם ובתשלום"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr "יישומים לניסוי בחינם לא יתעדכנו אוטומטית"
+
+#~ msgid "Get Involved or Sponsor Us"
+#~ msgstr "השתתפות או מימון"
 
 #~ msgid "Blueberry"
 #~ msgstr "אוכמניה"
@@ -339,9 +352,6 @@ msgstr "השתתפות או מימון"
 
 #~ msgid "Community Support…"
 #~ msgstr "תמיכה קהילתית…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "השתתפות במיזם…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "

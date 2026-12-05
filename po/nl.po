@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2026-01-23 22:55+0000\n"
 "Last-Translator: Bas Ernst <50556177+ErnstBas@users.noreply.github.com>\n"
 "Language-Team: Dutch <https://l10n.elementaryos.org/projects/installer/"
@@ -41,24 +41,16 @@ msgid "Get Started"
 msgstr "Aan de slag"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Download uw applicaties via AppCenter of sideload apps via Flatpak uit "
-"alternatieve bronnen."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Ik wil apps"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
-msgstr "Download apps gemaakt voor en door elementary OS in de AppCenter"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr "Sideload apps uit alternatieve bronnen zoals Flathub"
+msgid "Browse and install apps in Software"
+msgstr ""
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -257,18 +249,15 @@ msgid "Automatic Updates"
 msgstr "Automatische updates"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "Gratis & betaalde apps"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "Automatische updates"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr "Apps die gratis worden gebruikt zullen niet automatisch updaten"
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "Besturingssysteem"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "Zal worden geïnstalleerd wanneer het apparaat opnieuw wordt opgestart"
 
@@ -301,8 +290,32 @@ msgid "Our Website"
 msgstr "Onze website"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr "Doe mee of sponsor ons"
+#, fuzzy
+msgid "Get Involved"
+msgstr "Betrokken worden…"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Download uw applicaties via AppCenter of sideload apps via Flatpak uit "
+#~ "alternatieve bronnen."
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr "Download apps gemaakt voor en door elementary OS in de AppCenter"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr "Sideload apps uit alternatieve bronnen zoals Flathub"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "Gratis & betaalde apps"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr "Apps die gratis worden gebruikt zullen niet automatisch updaten"
+
+#~ msgid "Get Involved or Sponsor Us"
+#~ msgstr "Doe mee of sponsor ons"
 
 #~ msgid "Blueberry"
 #~ msgstr "Bosbes"
@@ -345,9 +358,6 @@ msgstr "Doe mee of sponsor ons"
 
 #~ msgid "Community Support…"
 #~ msgstr "Hulp uit de gebruikersgemeenschap…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "Betrokken worden…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "

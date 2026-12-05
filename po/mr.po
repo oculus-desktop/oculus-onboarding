@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2020-11-22 20:15+0000\n"
 "Last-Translator: Prachi Joshi <josprachi@yahoo.com>\n"
 "Language-Team: Marathi <https://l10n.elementary.io/projects/installer/"
@@ -41,33 +41,15 @@ msgid "Get Started"
 msgstr "सुरु करूया"
 
 #: src/Views/AppCenterView.vala:22
-#, fuzzy
-#| msgid ""
-#| "Get the apps you need on AppCenter. Curated apps are made for elementary "
-#| "OS and reviewed by elementary."
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"आपल्याला AppCenter वर आवश्यक अॅप्स मिळवा. पएलिमेंटरी OS साठी Curated अॅप्स तयार केले "
-"जातात आणि एलिमेंटरी द्वारे पुनरावलोकन केले जातात."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "काही अॅप्स मिळवा"
 
 #: src/Views/AppCenterView.vala:33
-#, fuzzy
-#| msgid ""
-#| "Get the apps you need on AppCenter. Curated apps are made for elementary "
-#| "OS and reviewed by elementary."
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
-msgstr ""
-"आपल्याला AppCenter वर आवश्यक अॅप्स मिळवा. पएलिमेंटरी OS साठी Curated अॅप्स तयार केले "
-"जातात आणि एलिमेंटरी द्वारे पुनरावलोकन केले जातात."
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
+msgid "Browse and install apps in Software"
 msgstr ""
 
 #: src/Views/EarlyAccessView.vala:13
@@ -86,7 +68,6 @@ msgstr ""
 
 #: src/Views/EarlyAccessView.vala:28
 #, fuzzy
-#| msgid "Some features are missing or incomplete"
 msgid "Some features may be missing or incomplete"
 msgstr "काही वैशिष्ट्ये गहाळ किंवा अपूर्ण आहेत"
 
@@ -141,9 +122,6 @@ msgstr ""
 
 #: src/Views/HouseKeepingView.vala:22
 #, fuzzy, c-format
-#| msgid ""
-#| "Old files can be automatically deleted after %u days to save space and "
-#| "help protect your privacy."
 msgid ""
 "Old files can be automatically deleted after %u day to save space and help "
 "protect your privacy."
@@ -165,7 +143,6 @@ msgstr "हाऊसकीपिंग"
 #: src/Views/HouseKeepingView.vala:64 src/Views/HouseKeepingView.vala:80
 #: src/Views/HouseKeepingView.vala:96
 #, fuzzy
-#| msgid "Automatically Delete:"
 msgid "Automatically Delete"
 msgstr "स्वयंचलितपणे हटवा:"
 
@@ -175,13 +152,11 @@ msgstr "जुन्या तात्पुरत्या फायली"
 
 #: src/Views/HouseKeepingView.vala:56
 #, fuzzy
-#| msgid "Trashed files"
 msgid "Downloaded files"
 msgstr "ट्रॅश केलेल्या फायली"
 
 #: src/Views/HouseKeepingView.vala:72
 #, fuzzy
-#| msgid "Trashed files"
 msgid "Screenshot files"
 msgstr "ट्रॅश केलेल्या फायली"
 
@@ -266,23 +241,19 @@ msgstr ""
 
 #: src/Views/UpdatesView.vala:12
 #, fuzzy
-#| msgid "Automatically Delete:"
 msgid "Automatic Updates"
 msgstr "स्वयंचलितपणे हटवा:"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr ""
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "स्वयंचलितपणे हटवा:"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr ""
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr ""
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr ""
 
@@ -292,15 +263,11 @@ msgstr "नवीन काय आहे"
 
 #: src/Views/WelcomeView.vala:88
 #, fuzzy
-#| msgid "Welcome to %s!"
 msgid "Welcome!"
 msgstr "%s वर आपले स्वागत आहे!"
 
 #: src/Views/WelcomeView.vala:94
 #, fuzzy
-#| msgid ""
-#| "Continue to set up some useful features. Visit the links below for more "
-#| "information about %s."
 msgid ""
 "Continue to set up some useful features. Visit the links below for more help "
 "with getting started."
@@ -309,7 +276,6 @@ msgstr ""
 
 #: src/Views/WelcomeView.vala:138
 #, fuzzy
-#| msgid "Basics Guide…"
 msgid "Basics Guide"
 msgstr "मूलभूत मार्गदर्शक…"
 
@@ -322,8 +288,30 @@ msgid "Our Website"
 msgstr ""
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr ""
+#, fuzzy
+msgid "Get Involved"
+msgstr "सहभागी व्हा…"
+
+#, fuzzy
+#~| msgid ""
+#~| "Get the apps you need on AppCenter. Curated apps are made for elementary "
+#~| "OS and reviewed by elementary."
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "आपल्याला AppCenter वर आवश्यक अॅप्स मिळवा. पएलिमेंटरी OS साठी Curated अॅप्स तयार "
+#~ "केले जातात आणि एलिमेंटरी द्वारे पुनरावलोकन केले जातात."
+
+#, fuzzy
+#~| msgid ""
+#~| "Get the apps you need on AppCenter. Curated apps are made for elementary "
+#~| "OS and reviewed by elementary."
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "आपल्याला AppCenter वर आवश्यक अॅप्स मिळवा. पएलिमेंटरी OS साठी Curated अॅप्स तयार "
+#~ "केले जातात आणि एलिमेंटरी द्वारे पुनरावलोकन केले जातात."
 
 #~ msgid "Blueberry"
 #~ msgstr "ब्लूबेरी"
@@ -360,9 +348,6 @@ msgstr ""
 
 #~ msgid "Community Support…"
 #~ msgstr "समुदाय समर्थन…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "सहभागी व्हा…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "

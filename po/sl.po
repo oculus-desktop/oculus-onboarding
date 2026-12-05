@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2026-01-21 18:55+0000\n"
 "Last-Translator: Jernej Virag <jernej@virag.si>\n"
 "Language-Team: Slovenian <https://l10n.elementaryos.org/projects/installer/"
@@ -42,24 +42,16 @@ msgid "Get Started"
 msgstr "Pričnite"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Pridobite aplikacije, ki jih potrebujete v AppCentru oz. naložite Flatpak "
-"aplikacije z drugih trgovin."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Pridobite nekaj aplikacij"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
-msgstr "Pridobite aplikacije narejene za elementary OS v AppCentru"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr "Naložite aplikacije z drugih trgovin kot npr. Flathub"
+msgid "Browse and install apps in Software"
+msgstr ""
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -131,9 +123,6 @@ msgstr "Datoteke shranite na zunanjo napravo za kasnejši dostop"
 
 #: src/Views/HouseKeepingView.vala:22
 #, fuzzy, c-format
-#| msgid ""
-#| "Old files can be automatically deleted after %u days to save space and "
-#| "help protect your privacy."
 msgid ""
 "Old files can be automatically deleted after %u day to save space and help "
 "protect your privacy."
@@ -264,18 +253,15 @@ msgid "Automatic Updates"
 msgstr "Samodejne posodobitve"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "Zastonj in kupljene aplikacije"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "Samodejne posodobitve"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr "Preizkusne aplikacije se ne bodo samodejno posodobile"
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "Operacijski sistem"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "bo nameščen ko ponovno zaženete to napravo"
 
@@ -308,8 +294,32 @@ msgid "Our Website"
 msgstr "Naša spletna stran"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr "Pomagajte ali nas sponzorirajte"
+#, fuzzy
+msgid "Get Involved"
+msgstr "Sodelujte z nami…"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Pridobite aplikacije, ki jih potrebujete v AppCentru oz. naložite Flatpak "
+#~ "aplikacije z drugih trgovin."
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr "Pridobite aplikacije narejene za elementary OS v AppCentru"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr "Naložite aplikacije z drugih trgovin kot npr. Flathub"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "Zastonj in kupljene aplikacije"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr "Preizkusne aplikacije se ne bodo samodejno posodobile"
+
+#~ msgid "Get Involved or Sponsor Us"
+#~ msgstr "Pomagajte ali nas sponzorirajte"
 
 #~ msgid "Blueberry"
 #~ msgstr "Borovnica"
@@ -349,9 +359,6 @@ msgstr "Pomagajte ali nas sponzorirajte"
 
 #~ msgid "Community Support…"
 #~ msgstr "Pomoč od skupnosti…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "Sodelujte z nami…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "

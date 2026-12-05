@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2026-02-08 15:55+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://l10n.elementaryos.org/projects/installer/"
@@ -41,25 +41,16 @@ msgid "Get Started"
 msgstr "Kom igång"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Hämta de appar du behöver på AppCenter eller sidoladda Flatpak-appar från "
-"alternativa butiker."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Skaffa några appar"
 
 #: src/Views/AppCenterView.vala:33
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+msgid "Browse and install apps in Software"
 msgstr ""
-"Hämta appar gjorda för elementary OS och granskade av elementary på AppCenter"
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
-msgstr "Sidoladda appar från alternativa appbutiker som Flathub"
 
 #: src/Views/EarlyAccessView.vala:13
 #, c-format
@@ -260,18 +251,15 @@ msgid "Automatic Updates"
 msgstr "Automatiska uppdateringar"
 
 #: src/Views/UpdatesView.vala:19
-msgid "Free & Purchased Apps"
-msgstr "Kostnadsfria och köpta appar"
+#, fuzzy
+msgid "Automatically Update Apps"
+msgstr "Automatiska uppdateringar"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr "Appar som provas kostnadsfritt uppdateras inte automatiskt"
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr "Operativsystem"
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr "Kommer att installeras när du väljer att starta om den här enheten"
 
@@ -304,8 +292,31 @@ msgid "Our Website"
 msgstr "Vår webbplats"
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
+#, fuzzy
+msgid "Get Involved"
 msgstr "Engagera dig eller sponsra oss"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Hämta de appar du behöver på AppCenter eller sidoladda Flatpak-appar från "
+#~ "alternativa butiker."
+
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "Hämta appar gjorda för elementary OS och granskade av elementary på "
+#~ "AppCenter"
+
+#~ msgid "Sideload apps from alternative app stores like Flathub"
+#~ msgstr "Sidoladda appar från alternativa appbutiker som Flathub"
+
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "Kostnadsfria och köpta appar"
+
+#~ msgid "Apps being tried for free will not update automatically"
+#~ msgstr "Appar som provas kostnadsfritt uppdateras inte automatiskt"
 
 #~ msgid "Blueberry"
 #~ msgstr "Blåbär"

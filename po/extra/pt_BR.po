@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2025-05-17 18:55+0000\n"
 "Last-Translator: Leonardo Lemos <leonardolemos@live.com>\n"
 "Language-Team: Portuguese (Brazil) <https://l10n.elementaryos.org/projects/"
@@ -29,73 +29,59 @@ msgstr "Bem-Vindo"
 msgid "Change common settings on first-run"
 msgstr "Mudar as configurações comuns na primeira execução"
 
-#: data/onboarding.metainfo.xml.in:49
-msgid "elementary, Inc."
-msgstr "elementary, Inc."
-
-#: data/onboarding.metainfo.xml.in:58 data/onboarding.metainfo.xml.in:69
-#: data/onboarding.metainfo.xml.in:80 data/onboarding.metainfo.xml.in:88
-#: data/onboarding.metainfo.xml.in:101 data/onboarding.metainfo.xml.in:111
-#: data/onboarding.metainfo.xml.in:123 data/onboarding.metainfo.xml.in:140
-#: data/onboarding.metainfo.xml.in:151 data/onboarding.metainfo.xml.in:162
-msgid "Updated translations"
-msgstr "Traduções atualizadas"
-
-#: data/onboarding.metainfo.xml.in:99
-msgid "Add back button"
-msgstr "Adicionado botão voltar"
-
-#: data/onboarding.metainfo.xml.in:100
-msgid "Redesign links to match System Settings"
-msgstr "Redesenhar links para corresponder às Configurações do Sistema"
-
-#: data/onboarding.metainfo.xml.in:109
-msgid "UpdatesView: add OS updates"
-msgstr "UpdatesView: adicionado atualizações do OS"
-
-#: data/onboarding.metainfo.xml.in:110
-msgid "Improve screenreader support"
-msgstr "Melhora o suporte ao leitor de tela"
-
-#: data/onboarding.metainfo.xml.in:122
-msgid "Use the current wallpaper in the \"Choose your look\" view"
-msgstr "Use o papel de parede atual na etapa \"Escolha seu visual\""
-
-#: data/onboarding.metainfo.xml.in:135
-msgid "Redesigned app icon"
-msgstr "Ícone do aplicativo redesenhado"
-
-#: data/onboarding.metainfo.xml.in:136
-msgid "Generate a main page icon using the default wallpaper and accent color"
+#: data/onboarding.metainfo.xml.in:15
+msgid "Based on upstream work by elementary, Inc."
 msgstr ""
-"Gere um ícone de página principal usando o papel de parede padrão e a cor de "
-"destaque"
 
-#: data/onboarding.metainfo.xml.in:137
-msgid "Use bolder typography"
-msgstr "Use a tipografia em negrito"
+#~ msgid "elementary, Inc."
+#~ msgstr "elementary, Inc."
 
-#: data/onboarding.metainfo.xml.in:138
-msgid "Redesign app page to better explain sideloading and alt stores"
-msgstr ""
-"Redesenhe a página do aplicativo para explicar melhor o sideloading e as "
-"lojas alternativas"
+#~ msgid "Updated translations"
+#~ msgstr "Traduções atualizadas"
 
-#: data/onboarding.metainfo.xml.in:139
-msgid "Always warn about Early Access builds"
-msgstr "Sempre avise sobre compilações de acesso antecipado"
+#~ msgid "Add back button"
+#~ msgstr "Adicionado botão voltar"
 
-#: data/onboarding.metainfo.xml.in:159
-msgid "Add Automatic Updates view"
-msgstr "Adicionar visualização de atualizações automáticas"
+#~ msgid "Redesign links to match System Settings"
+#~ msgstr "Redesenhar links para corresponder às Configurações do Sistema"
 
-#: data/onboarding.metainfo.xml.in:160
-msgid "Add Sunset to Sunrise to Style View"
-msgstr "Adicione etapa de estilização \"do pôr do sol ao nascer do sol\""
+#~ msgid "UpdatesView: add OS updates"
+#~ msgstr "UpdatesView: adicionado atualizações do OS"
 
-#: data/onboarding.metainfo.xml.in:161
-msgid "Update for OS 7 and Gtk 4"
-msgstr "Atualização para o OS 8 e Gtk 4"
+#~ msgid "Improve screenreader support"
+#~ msgstr "Melhora o suporte ao leitor de tela"
+
+#~ msgid "Use the current wallpaper in the \"Choose your look\" view"
+#~ msgstr "Use o papel de parede atual na etapa \"Escolha seu visual\""
+
+#~ msgid "Redesigned app icon"
+#~ msgstr "Ícone do aplicativo redesenhado"
+
+#~ msgid ""
+#~ "Generate a main page icon using the default wallpaper and accent color"
+#~ msgstr ""
+#~ "Gere um ícone de página principal usando o papel de parede padrão e a cor "
+#~ "de destaque"
+
+#~ msgid "Use bolder typography"
+#~ msgstr "Use a tipografia em negrito"
+
+#~ msgid "Redesign app page to better explain sideloading and alt stores"
+#~ msgstr ""
+#~ "Redesenhe a página do aplicativo para explicar melhor o sideloading e as "
+#~ "lojas alternativas"
+
+#~ msgid "Always warn about Early Access builds"
+#~ msgstr "Sempre avise sobre compilações de acesso antecipado"
+
+#~ msgid "Add Automatic Updates view"
+#~ msgstr "Adicionar visualização de atualizações automáticas"
+
+#~ msgid "Add Sunset to Sunrise to Style View"
+#~ msgstr "Adicione etapa de estilização \"do pôr do sol ao nascer do sol\""
+
+#~ msgid "Update for OS 7 and Gtk 4"
+#~ msgstr "Atualização para o OS 8 e Gtk 4"
 
 #~ msgid "Fix blurry icon in AppCenter"
 #~ msgstr "Corrigir ícone embaçado no Central de Aplicativos"

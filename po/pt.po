@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.onboarding\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 20:49+0000\n"
 "PO-Revision-Date: 2023-04-15 14:59+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese <https://l10n.elementary.io/projects/installer/"
@@ -41,29 +41,15 @@ msgid "Get Started"
 msgstr "Iniciar"
 
 #: src/Views/AppCenterView.vala:22
-msgid ""
-"Get the apps you need on AppCenter or sideload Flatpak apps from alternative "
-"stores."
+msgid "Get the apps you need in Software."
 msgstr ""
-"Obtenha as aplicações de que necessita no centro de Aplicações ou no "
-"sideload de aplicações Flatpak a partir de lojas alternativas."
 
 #: src/Views/AppCenterView.vala:24
 msgid "Get Some Apps"
 msgstr "Obtenha algumas aplicações"
 
 #: src/Views/AppCenterView.vala:33
-#, fuzzy
-#| msgid ""
-#| "Get the apps you need on AppCenter. Curated apps are made for elementary "
-#| "OS and reviewed by elementary."
-msgid "Get apps made for elementary OS and reviewed by elementary on AppCenter"
-msgstr ""
-"Obtenha as aplicações de que precisa no Centro de Aplicações. As aplicações "
-"categorizadas são feitas para o elementary OS e revistas pelo elementary."
-
-#: src/Views/AppCenterView.vala:53
-msgid "Sideload apps from alternative app stores like Flathub"
+msgid "Browse and install apps in Software"
 msgstr ""
 
 #: src/Views/EarlyAccessView.vala:13
@@ -156,7 +142,6 @@ msgstr "Limpeza"
 #: src/Views/HouseKeepingView.vala:64 src/Views/HouseKeepingView.vala:80
 #: src/Views/HouseKeepingView.vala:96
 #, fuzzy
-#| msgid "Automatically Delete:"
 msgid "Automatically Delete"
 msgstr "Eliminar automaticamente:"
 
@@ -170,7 +155,6 @@ msgstr "Ficheiros transferidos"
 
 #: src/Views/HouseKeepingView.vala:72
 #, fuzzy
-#| msgid "Trashed files"
 msgid "Screenshot files"
 msgstr "Ficheiros no lixo"
 
@@ -265,19 +249,14 @@ msgstr "Atualizações automáticas"
 
 #: src/Views/UpdatesView.vala:19
 #, fuzzy
-#| msgid "Free & Paid Apps:"
-msgid "Free & Purchased Apps"
-msgstr "Aplicações pagas e gratuitas:"
+msgid "Automatically Update Apps"
+msgstr "Atualizações automáticas"
 
-#: src/Views/UpdatesView.vala:21
-msgid "Apps being tried for free will not update automatically"
-msgstr ""
-
-#: src/Views/UpdatesView.vala:31
+#: src/Views/UpdatesView.vala:30
 msgid "Operating System"
 msgstr ""
 
-#: src/Views/UpdatesView.vala:33
+#: src/Views/UpdatesView.vala:32
 msgid "Will be installed when you choose to restart this device"
 msgstr ""
 
@@ -287,15 +266,11 @@ msgstr "O que há de novo"
 
 #: src/Views/WelcomeView.vala:88
 #, fuzzy
-#| msgid "Welcome to %s!"
 msgid "Welcome!"
 msgstr "Bem-vindo ao %s!"
 
 #: src/Views/WelcomeView.vala:94
 #, fuzzy
-#| msgid ""
-#| "Continue to set up some useful features. Visit the links below for more "
-#| "information about %s."
 msgid ""
 "Continue to set up some useful features. Visit the links below for more help "
 "with getting started."
@@ -305,7 +280,6 @@ msgstr ""
 
 #: src/Views/WelcomeView.vala:138
 #, fuzzy
-#| msgid "Basics Guide…"
 msgid "Basics Guide"
 msgstr "Guia Básico…"
 
@@ -318,8 +292,32 @@ msgid "Our Website"
 msgstr ""
 
 #: src/Views/WelcomeView.vala:159
-msgid "Get Involved or Sponsor Us"
-msgstr ""
+#, fuzzy
+msgid "Get Involved"
+msgstr "Participe…"
+
+#~ msgid ""
+#~ "Get the apps you need on AppCenter or sideload Flatpak apps from "
+#~ "alternative stores."
+#~ msgstr ""
+#~ "Obtenha as aplicações de que necessita no centro de Aplicações ou no "
+#~ "sideload de aplicações Flatpak a partir de lojas alternativas."
+
+#, fuzzy
+#~| msgid ""
+#~| "Get the apps you need on AppCenter. Curated apps are made for elementary "
+#~| "OS and reviewed by elementary."
+#~ msgid ""
+#~ "Get apps made for elementary OS and reviewed by elementary on AppCenter"
+#~ msgstr ""
+#~ "Obtenha as aplicações de que precisa no Centro de Aplicações. As "
+#~ "aplicações categorizadas são feitas para o elementary OS e revistas pelo "
+#~ "elementary."
+
+#, fuzzy
+#~| msgid "Free & Paid Apps:"
+#~ msgid "Free & Purchased Apps"
+#~ msgstr "Aplicações pagas e gratuitas:"
 
 #~ msgid "Blueberry"
 #~ msgstr "Mirtilo"
@@ -356,9 +354,6 @@ msgstr ""
 
 #~ msgid "Community Support…"
 #~ msgstr "Suporte da Comunidade…"
-
-#~ msgid "Get Involved…"
-#~ msgstr "Participe…"
 
 #~ msgid ""
 #~ "Continue to set up some useful new features. For more detailed "
