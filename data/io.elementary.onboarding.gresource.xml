@@ -10,6 +10,11 @@
     <file alias="scalable/categories/clicking-symbolic.svg" compressed="true" preprocess="xml-stripblanks">icons/clicking.svg</file>
     <file alias="scalable/categories/quick-settings-symbolic.svg" compressed="true" preprocess="xml-stripblanks">icons/quick-settings.svg</file>
 
+    <file alias="scalable/apps/oculus-source-fedora.svg" compressed="true" preprocess="xml-stripblanks">icons/sources/oculus-source-fedora.svg</file>
+    <file alias="scalable/apps/oculus-source-flathub.svg" compressed="true" preprocess="xml-stripblanks">icons/sources/oculus-source-flathub.svg</file>
+    <file alias="scalable/apps/oculus-source-flatpark.svg" compressed="true" preprocess="xml-stripblanks">icons/sources/oculus-source-flatpark.svg</file>
+    <file alias="scalable/apps/oculus-source-codecs.svg" compressed="true" preprocess="xml-stripblanks">icons/sources/oculus-source-codecs.svg</file>
+
     <file alias="24x24@2/apps/folder-screenshots-icon.svg" compressed="true" preprocess="xml-stripblanks">folder-screenshots-icon/24.svg</file>
     <file alias="24x24/apps/folder-screenshots-icon.svg" compressed="true" preprocess="xml-stripblanks">folder-screenshots-icon/24.svg</file>
   </gresource>

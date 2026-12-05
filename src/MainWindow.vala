@@ -97,6 +97,11 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
                 var appcenter_view = new AppCenterView ();
                 pages.append (appcenter_view);
             }
+
+            // Oculus Desktop: opt-in extra app sources and codecs (the Oculus remote is the only default)
+            if (!("software-sources" in viewed) && !guest_session && SoftwareSourcesView.available ()) {
+                pages.append (new SoftwareSourcesView ());
+            }
         }
 
         if (!("updates" in viewed || guest_session)) {

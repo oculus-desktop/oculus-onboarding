@@ -19,7 +19,7 @@ public class Onboarding.AppCenterView : AbstractOnboardingView {
     public AppCenterView () {
         Object (
             view_name: "appcenter",
-            description: _("Get the apps you need on AppCenter or sideload Flatpak apps from alternative stores."),
+            description: _("Get the apps you need in Software."),
             icon_name: "system-software-install",
             title: _("Get Some Apps")
         );
@@ -30,7 +30,7 @@ public class Onboarding.AppCenterView : AbstractOnboardingView {
             icon_size = Gtk.IconSize.LARGE
         };
 
-        var appcenter_label = new Gtk.Label (_("Get apps made for elementary OS and reviewed by elementary on AppCenter")) {
+        var appcenter_label = new Gtk.Label (_("Browse and install apps in Software")) {
             hexpand = true,
             xalign = 0,
             wrap = true
@@ -46,41 +46,12 @@ public class Onboarding.AppCenterView : AbstractOnboardingView {
         appcenter_button.add_css_class ("text-button");
         appcenter_label.mnemonic_widget = appcenter_button;
 
-        var sideload_image = new Gtk.Image.from_icon_name ("io.elementary.sideload") {
-            icon_size = Gtk.IconSize.LARGE
-        };
-
-        var sideload_label = new Gtk.Label (_("Sideload apps from alternative app stores like Flathub")) {
-            hexpand = true,
-            xalign = 0,
-            wrap = true
-        };
-
-        var sideload_box = new Granite.Box (HORIZONTAL, HALF);
-        sideload_box.append (sideload_image);
-        sideload_box.append (sideload_label);
-
-        var sideload_button = new Gtk.Button () {
-            child = sideload_box
-        };
-        sideload_button.add_css_class ("text-button");
-        sideload_label.mnemonic_widget = sideload_button;
-
         custom_bin.append (appcenter_button);
-        custom_bin.append (sideload_button);
 
         appcenter_button.clicked.connect (() => {
             try {
                 var appcenter = new DesktopAppInfo ("io.elementary.appcenter.desktop");
                 appcenter.launch (null, null);
-            } catch (Error e) {
-                critical (e.message);
-            }
-        });
-
-        sideload_button.clicked.connect (() => {
-            try {
-                AppInfo.launch_default_for_uri ("https://flathub.org", null);
             } catch (Error e) {
                 critical (e.message);
             }
