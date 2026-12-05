@@ -100,7 +100,7 @@ public class Onboarding.WelcomeView : AbstractOnboardingView {
     construct {
         if (Gtk.IconTheme.get_for_display (Gdk.Display.get_default ()).has_icon (icon_name + "-symbolic")) {
             foreach (unowned var path in Environment.get_system_data_dirs ()) {
-                var file_path = Path.build_path (Path.DIR_SEPARATOR_S, path, "backgrounds", "elementaryos-default");
+                var file_path = Path.build_path (Path.DIR_SEPARATOR_S, path, "backgrounds", "oculus", "default.png");
                 var file = File.new_for_path (file_path);
 
                 if (file.query_exists ()) {

@@ -53,16 +53,9 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
 
         // Always show Early Access view on pre-release builds
         var early_access = false;
-        var apt_sources = File.new_for_path ("/etc/apt/sources.list.d/elementary.list");
-        try {
-            var @is = apt_sources.read ();
-            var dis = new DataInputStream (@is);
-
-            if ("daily" in dis.read_line ()) {
-                early_access = true;
-            }
-        } catch (Error e) {
-            critical ("Couldn't read apt sources: %s", e.message);
+        // Oculus pre-release images set VARIANT_ID=prerelease in /etc/os-release
+        if (Environment.get_os_info ("VARIANT_ID") == "prerelease") {
+            early_access = true;
         }
 
         var guest_session = Environment.get_user_name ().has_prefix ("guest-");

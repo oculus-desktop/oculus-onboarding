@@ -12,11 +12,12 @@
   <summary>Change common settings on first-run</summary>
   <description>
     <p></p>
+    <p>Based on upstream work by elementary, Inc.</p>
   </description>
 
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/elementary/onboarding/8.0.3/data/screenshot.png</image>
+      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-desktop/HEAD/data/screenshot.png</image>
     </screenshot>
   </screenshots>
 
@@ -43,11 +44,10 @@
   <url type="bugtracker">https://github.com/oculus-desktop/oculus-onboarding/issues</url>
   <url type="help">https://oculusdesktop.com/help</url>
 
-  <developer id="org.elementaryos">
-    <name>elementary, Inc.</name>
+  <developer id="com.oculusdesktop">
+    <name>Oculus Desktop Project</name>
   </developer>
-  <project_group>elementary</project_group>
-  <update_contact>contact_at_elementary.io</update_contact>
+  <project_group>Oculus Desktop</project_group>
 
   <releases>
     <release version="8.1.0" date="2026-04-03" urgency="medium">
@@ -57,7 +57,7 @@
         </ul>
       </description>
       <issues>
-        <issue url="https://github.com/elementary/onboarding/issues/273">Explain ways to get to settings</issue>
+        <issue>Explain ways to get to settings</issue>
       </issues>
     </release>
     
@@ -68,7 +68,7 @@
         </ul>
       </description>
       <issues>
-        <issue url="https://github.com/elementary/onboarding/issues/259">Oversized third tumbnail in the accent page</issue>
+        <issue>Oversized third tumbnail in the accent page</issue>
       </issues>
     </release>
 
@@ -87,7 +87,7 @@
         </ul>
       </description>
       <issues>
-        <issue url="https://github.com/elementary/onboarding/issues/241">WelcomeView: Unable to open links</issue>
+        <issue>WelcomeView: Unable to open links</issue>
       </issues>
     </release>
 
@@ -110,7 +110,7 @@
         </ul>
       </description>
       <issues>
-        <issue url="https://github.com/elementary/onboarding/issues/217">Improve tab key behaviour</issue>
+        <issue>Improve tab key behaviour</issue>
       </issues>
     </release>
 
@@ -122,8 +122,8 @@
         </ul>
       </description>
       <issues>
-        <issue url="https://github.com/elementary/onboarding/issues/189">Allow to automatically delete old screenshots using housekeeping</issue>
-        <issue url="https://github.com/elementary/onboarding/issues/209">Welcome view references distro name for Pantheon links</issue>
+        <issue>Allow to automatically delete old screenshots using housekeeping</issue>
+        <issue>Welcome view references distro name for Pantheon links</issue>
       </issues>
     </release>
 
@@ -139,7 +139,7 @@
         </ul>
       </description>
       <issues>
-        <issue url="https://github.com/elementary/onboarding/issues/204">Handle guest account warning</issue>
+        <issue>Handle guest account warning</issue>
       </issues>
     </release>
 
