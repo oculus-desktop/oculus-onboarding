@@ -30,13 +30,13 @@ public class Onboarding.TailscaleView : AbstractOnboardingView {
         Object (
             view_name: "tailscale",
             description: _("Connect your devices over a private network. Share files between them, reach them by name from anywhere, and use another device as an exit node. You can change this later in System Settings."),
-            icon_name: "network-vpn",
+            icon_name: "com.oculusdesktop.tailscale",
             title: _("Use Tailscale")
         );
     }
 
     construct {
-        var image = new Gtk.Image.from_icon_name ("network-vpn") {
+        var image = new Gtk.Image.from_icon_name ("com.oculusdesktop.tailscale") {
             icon_size = Gtk.IconSize.LARGE
         };
 
