@@ -13,6 +13,7 @@ vala_files = [
     'Views/OnlineAccountsView.vala',
     'Views/SoftwareSourcesView.vala',
     'Views/StyleView.vala',
+    'Views/TailscaleView.vala',
     'Views/UpdatesView.vala',
     'Views/WelcomeView.vala'
 ]

@@ -104,6 +104,11 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
             }
         }
 
+        // Oculus Desktop: opt-in Tailscale
+        if (!("tailscale" in viewed || guest_session) && TailscaleView.available ()) {
+            pages.append (new TailscaleView ());
+        }
+
         if (!("updates" in viewed || guest_session)) {
             var updates_view = new UpdatesView ();
             pages.append (updates_view);
