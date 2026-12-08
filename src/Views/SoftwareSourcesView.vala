@@ -191,7 +191,12 @@ public class Onboarding.SoftwareSourcesView : AbstractOnboardingView {
 
         if (failure != null) {
             warning ("Couldn't change %s: %s", row.id, failure);
-            error_label.label = _("Couldn't change “%s”. Check your network connection and try again.").printf (row.title);
+            // flatpak's words when the password prompt is cancelled or refused; the network isn't the problem then
+            if ("not allowed for user" in failure) {
+                error_label.label = _("“%s” wasn't changed: that needs an administrator's password.").printf (row.title);
+            } else {
+                error_label.label = _("Couldn't change “%s”. Check your network connection and try again.").printf (row.title);
+            }
             error_label.visible = true;
 
             // Put the switch back to what the system really has
