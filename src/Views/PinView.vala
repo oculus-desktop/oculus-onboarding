@@ -65,7 +65,7 @@ public class Onboarding.PinView : AbstractOnboardingView {
             view_name: "pin",
             description: out_of_date
                 ? _("Your password has changed, so your old PIN no longer works. Set it up again with your new password.")
-                : _("Unlock this computer with 6 to 12 digits instead of your password. The PIN only works on this computer, and your password keeps working."),
+                : _("Unlock this computer with 4 to 12 digits instead of your password. The PIN only works on this computer, and your password keeps working."),
             icon_name: "dialog-password",
             title: out_of_date ? _("Set Up Your PIN Again") : _("Set Up a PIN")
         );
@@ -161,13 +161,13 @@ public class Onboarding.PinView : AbstractOnboardingView {
         var pin = pin_entry.text;
         string? problem = null;
         if (!is_digits (pin) || pin.length > 12) {
-            problem = _("A PIN is 6 to 12 digits.");
-        } else if (pin.length >= 6 && confirm_entry.text.length >= pin.length && confirm_entry.text != pin) {
+            problem = _("A PIN is 4 to 12 digits.");
+        } else if (pin.length >= 4 && confirm_entry.text.length >= pin.length && confirm_entry.text != pin) {
             problem = _("The PINs do not match.");
         }
 
         show_status (problem, true);
-        set_button.sensitive = !saving && password_entry.text != "" && pin.length >= 6 && pin.length <= 12
+        set_button.sensitive = !saving && password_entry.text != "" && pin.length >= 4 && pin.length <= 12
             && is_digits (pin) && confirm_entry.text == pin;
     }
 
