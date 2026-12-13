@@ -23,6 +23,8 @@ public abstract class Onboarding.AbstractOnboardingView : Adw.NavigationPage {
 
     protected Granite.Box custom_bin { get; private set; }
     protected Gtk.Image image { get; private set; }
+    protected Gtk.Button back_button { get; private set; }
+    protected Gtk.Button next_button { get; private set; }
 
     construct {
         image = new Gtk.Image.from_icon_name (icon_name) {
@@ -67,9 +69,9 @@ public abstract class Onboarding.AbstractOnboardingView : Adw.NavigationPage {
             valign = CENTER
         };
 
-        var back_button = new Gtk.Button ();
+        back_button = new Gtk.Button ();
 
-        var next_button = new Gtk.Button.with_label (_("Next")) {
+        next_button = new Gtk.Button.with_label (_("Next")) {
             action_name = "win.next"
         };
         next_button.add_css_class (Granite.CssClass.SUGGESTED);

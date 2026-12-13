@@ -11,6 +11,7 @@ vala_files = [
     'Views/HouseKeepingView.vala',
     'Views/NightLightView.vala',
     'Views/OnlineAccountsView.vala',
+    'Views/PinView.vala',
     'Views/SoftwareSourcesView.vala',
     'Views/StyleView.vala',
     'Views/TailscaleView.vala',
