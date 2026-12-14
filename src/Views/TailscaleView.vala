@@ -16,6 +16,7 @@ public class Onboarding.TailscaleView : AbstractOnboardingView {
     private Gtk.Label status_label;
     private Gtk.Label error_label;
     private Gtk.Button login_button;
+    private Gtk.Entry server_entry;
     private DBusProxy? service = null;
     private bool syncing = true;
     private bool signing_in = false;
@@ -82,7 +83,23 @@ public class Onboarding.TailscaleView : AbstractOnboardingView {
         };
         error_label.add_css_class (Granite.CssClass.ERROR);
 
+        server_entry = new Gtk.Entry () {
+            placeholder_text = "https://headscale.example.com"
+        };
+        var server_label = new Granite.HeaderLabel (_("Headscale Server")) {
+            mnemonic_widget = server_entry,
+            secondary_text = _("Leave empty to use Tailscale's service.")
+        };
+        var server_box = new Gtk.Box (VERTICAL, 6);
+        server_box.append (server_label);
+        server_box.append (server_entry);
+
+        var server_expander = new Gtk.Expander (_("Use another server")) {
+            child = server_box
+        };
+
         custom_bin.append (row);
+        custom_bin.append (server_expander);
         custom_bin.append (status_label);
         custom_bin.append (login_button);
         custom_bin.append (error_label);
@@ -170,6 +187,11 @@ public class Onboarding.TailscaleView : AbstractOnboardingView {
 
         var ok = yield run_helper (on ? "enable" : "disable");
 
+        var server = server_entry.text.strip ();
+        if (ok && on && server != "") {
+            ok = yield run_helper ("set-server", server);
+        }
+
         if (ok && on && service != null) {
             signing_in = true;
             opened_url = "";
@@ -206,9 +228,13 @@ public class Onboarding.TailscaleView : AbstractOnboardingView {
         update ();
     }
 
-    private async bool run_helper (string verb) {
+    private async bool run_helper (string verb, string? argument = null) {
         try {
-            var process = new Subprocess (SubprocessFlags.STDERR_PIPE, "pkexec", HELPER, verb);
+            string[] command = { "pkexec", HELPER, verb };
+            if (argument != null) {
+                command += argument;
+            }
+            var process = new Subprocess.newv (command, SubprocessFlags.STDERR_PIPE);
             string? stderr_text;
             yield process.communicate_utf8_async (null, null, null, out stderr_text);
             if (!process.get_successful ()) {
