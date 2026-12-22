@@ -18,6 +18,7 @@ cc = meson.get_compiler('c')
 gee_dep = dependency('gee-0.8')
 glib_dep = dependency('glib-2.0', version: '>=2.64.0')
 gobject_dep = dependency('gobject-2.0')
+json_dep = dependency('json-glib-1.0')
 granite_dep = dependency('granite-9', version: '>=9.0.0')
 gtk_dep = dependency('gtk4', version: '>= 4.10')
 posix_dep = meson.get_compiler('vala').find_library('posix')
@@ -27,6 +28,7 @@ pantheon_wayland_dep = dependency('pantheon-wayland-1')
 
 dependencies = [
     gee_dep,
+    json_dep,
     glib_dep,
     gobject_dep,
     granite_dep,

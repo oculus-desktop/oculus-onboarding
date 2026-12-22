@@ -5,6 +5,7 @@ vala_files = [
     'Utils.vala',
     'Views/AbstractOnboardingView.vala',
     'Views/AppCenterView.vala',
+    'Views/DictationView.vala',
     'Views/EarlyAccessView.vala',
     'Views/FinishView.vala',
     'Views/GuestView.vala',

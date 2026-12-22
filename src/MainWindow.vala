@@ -120,6 +120,13 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
             pages.append (new TailscaleView ());
         }
 
+        // Oculus Desktop: opt-in dictation. New to accounts that finished onboarding earlier, too
+        DictationView? dictation_view = null;
+        if (!("dictation" in viewed || guest_session) && DictationView.available ()) {
+            dictation_view = new DictationView ();
+            pages.append (dictation_view);
+        }
+
         if (!("updates" in viewed || guest_session)) {
             var updates_view = new UpdatesView ();
             pages.append (updates_view);
@@ -138,12 +145,17 @@ public class Onboarding.MainWindow : Gtk.ApplicationWindow, PantheonWayland.Exte
         finish_view = new FinishView ();
         pages.append (finish_view);
 
-        // Nothing else to show a returning user: ask about the PIN alone, without welcoming them again
-        if (stale_pin_view != null && pages.n_items == 3 && "finish" in viewed) {
+        // Nothing else to show a returning user: ask about the PIN, or about dictation, alone, without welcoming them again
+        if ((stale_pin_view != null || dictation_view != null) && pages.n_items == 3 && "finish" in viewed) {
             pages.remove (2);
             pages.remove (0);
-            navigation_view.replace ({ stale_pin_view });
-            stale_pin_view.show_alone ();
+            if (stale_pin_view != null) {
+                navigation_view.replace ({ stale_pin_view });
+                stale_pin_view.show_alone ();
+            } else {
+                navigation_view.replace ({ dictation_view });
+                dictation_view.show_alone ();
+            }
         }
 
         child = navigation_view;
