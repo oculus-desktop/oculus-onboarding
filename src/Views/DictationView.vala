@@ -17,6 +17,7 @@ public class Onboarding.DictationView : AbstractOnboardingView {
     private Gtk.ProgressBar progress;
     private bool syncing = false;
     private bool busy = false;
+    private int metered_megabytes = 0;
 
     public static bool available () {
         var source = GLib.SettingsSchemaSource.get_default ();
@@ -132,7 +133,11 @@ public class Onboarding.DictationView : AbstractOnboardingView {
             syncing = true;
             toggle.active = false;
             syncing = false;
-            show_status (_("Couldn't turn on dictation: %s You can try again in System Settings → Keyboard.").printf (e.message), true);
+            if (metered_megabytes > 0) {
+                show_status (_("You're on a metered connection, and the speech models are about %d MB. Turn dictation on in System Settings → Keyboard when you're on another network.").printf (metered_megabytes));
+            } else {
+                show_status (_("Couldn't turn on dictation: %s You can try again in System Settings → Keyboard.").printf (e.message), true);
+            }
         }
         toggle.sensitive = true;
         next_button.sensitive = true;
@@ -144,6 +149,7 @@ public class Onboarding.DictationView : AbstractOnboardingView {
         progress.fraction = 0;
         progress.visible = true;
 
+        metered_megabytes = 0;
         var process = new Subprocess (STDOUT_PIPE | STDERR_SILENCE, "oculus-myna-models", "install");
         var reader = new DataInputStream (process.get_stdout_pipe ());
         string? failure = null;
@@ -154,6 +160,9 @@ public class Onboarding.DictationView : AbstractOnboardingView {
                 if (object.has_member ("fraction")) {
                     progress.fraction = object.get_double_member ("fraction");
                 }
+                if (object.has_member ("metered")) {
+                    metered_megabytes = (int) object.get_int_member ("megabytes");
+                }
                 if (object.has_member ("error")) {
                     failure = object.get_string_member ("error");
                 }
@@ -162,6 +171,9 @@ public class Onboarding.DictationView : AbstractOnboardingView {
             }
         }
         yield process.wait_async ();
+        if (metered_megabytes > 0) {
+            throw new IOError.FAILED ("metered");
+        }
         if (!process.get_successful ()) {
             throw new IOError.FAILED (failure ?? _("The download did not finish. Check your internet connection."));
         }
