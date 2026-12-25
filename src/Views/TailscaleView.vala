@@ -10,6 +10,8 @@
  */
 public class Onboarding.TailscaleView : AbstractOnboardingView {
     private const string HELPER = "/usr/libexec/oculus-tailscale";
+    // Set by the tests to run a stand-in
+    public static string? helper_override;
 
     private Gtk.Switch toggle;
     private Gtk.Spinner spinner;
@@ -23,7 +25,7 @@ public class Onboarding.TailscaleView : AbstractOnboardingView {
     private string opened_url = "";
 
     public static bool available () {
-        return FileUtils.test (HELPER, FileTest.IS_EXECUTABLE)
+        return FileUtils.test (helper_override ?? HELPER, FileTest.IS_EXECUTABLE)
             && Environment.find_program_in_path ("tailscale") != null;
     }
 
@@ -230,7 +232,7 @@ public class Onboarding.TailscaleView : AbstractOnboardingView {
 
     private async bool run_helper (string verb, string? argument = null) {
         try {
-            string[] command = { "pkexec", HELPER, verb };
+            string[] command = { "pkexec", helper_override ?? HELPER, verb };
             if (argument != null) {
                 command += argument;
             }

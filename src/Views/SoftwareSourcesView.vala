@@ -11,6 +11,8 @@
  */
 public class Onboarding.SoftwareSourcesView : AbstractOnboardingView {
     private const string REMOTES_DIR = "/usr/share/oculus/remotes";
+    // Set by the tests to use definitions of their own
+    public static string? remotes_override;
     private const string OCULUS_REMOTE = "oculus";
     private const string CODECS_APP = "com.oculusdesktop.ExtraCodecs";
     private const string FILTER_PATH = "/usr/share/oculus/filters/in-image-apps.filter";
@@ -22,7 +24,7 @@ public class Onboarding.SoftwareSourcesView : AbstractOnboardingView {
 
     public static bool available () {
         return Environment.find_program_in_path ("flatpak") != null
-            && FileUtils.test (Path.build_filename (REMOTES_DIR, "flathub.flatpakrepo"), FileTest.EXISTS);
+            && FileUtils.test (Path.build_filename (remotes_override ?? REMOTES_DIR, "flathub.flatpakrepo"), FileTest.EXISTS);
     }
 
     public SoftwareSourcesView () {
@@ -115,7 +117,7 @@ public class Onboarding.SoftwareSourcesView : AbstractOnboardingView {
     }
 
     private static string definition (string id) {
-        return Path.build_filename (REMOTES_DIR, id + ".flatpakrepo");
+        return Path.build_filename (remotes_override ?? REMOTES_DIR, id + ".flatpakrepo");
     }
 
     // Reflect what is really configured, so coming back to this page (or a previous choice made in Software) shows the truth

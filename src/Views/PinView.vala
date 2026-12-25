@@ -10,6 +10,8 @@
  */
 public class Onboarding.PinView : AbstractOnboardingView {
     private const string SOCKET_PATH = "/run/oculus-pin.sock";
+    // Set by the tests to reach a stand-in
+    public static string? socket_override;
 
     private Gtk.PasswordEntry password_entry;
     private Gtk.PasswordEntry pin_entry;
@@ -31,7 +33,7 @@ public class Onboarding.PinView : AbstractOnboardingView {
 
     public static State get_state () {
         try {
-            var connection = new SocketClient ().connect (new UnixSocketAddress (SOCKET_PATH));
+            var connection = new SocketClient ().connect (new UnixSocketAddress (socket_override ?? SOCKET_PATH));
             var request = new ByteArray ();
             request.append ("status".data);
             request.append ({ 0 });
@@ -211,7 +213,7 @@ public class Onboarding.PinView : AbstractOnboardingView {
     // `owned`: Vala does not keep an array alive for a call started with begin ()
     private async string send (owned string[] fields) {
         try {
-            var connection = yield new SocketClient ().connect_async (new UnixSocketAddress (SOCKET_PATH), null);
+            var connection = yield new SocketClient ().connect_async (new UnixSocketAddress (socket_override ?? SOCKET_PATH), null);
 
             var request = new ByteArray ();
             for (int i = 0; i < fields.length; i++) {
