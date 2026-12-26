@@ -5,6 +5,24 @@ private string bin;
 private string pin_reply;
 private GenericArray<string> pin_requests;
 private Gtk.Application app;
+private DBusConnection? tailscale_bus = null;
+
+// What the stand-ins read and write, which no case may inherit from another
+private const string[] STATE = {
+    "codecs", "flatpak.fail", "flatpak.log", "flatpak.remotes", "myna.code", "myna.install", "myna.status", "opened",
+    "pkexec.code", "pkexec.log", "systemctl.enabled", "systemctl.log"
+};
+
+private const string[] SCHEMAS = {
+    "io.elementary.settings-daemon.housekeeping",
+    "org.gnome.settings-daemon.plugins.color",
+    "io.elementary.settings-daemon.prefers-color-scheme",
+    "io.elementary.settings-daemon.interface",
+    "io.elementary.appcenter.settings",
+    "io.elementary.settings-daemon.system-update",
+    "com.canonical.Myna.Dictation",
+    "io.elementary.onboarding",
+};
 
 private void program (string name, string script) {
     var path = Path.build_filename (bin, name);
@@ -289,16 +307,34 @@ public class FakeTailscale : Object {
 
 private FakeTailscale tailscale;
 
-private void start_tailscale () {
+private DBusConnection start_tailscale () {
     try {
-        var bus = Bus.get_sync (BusType.SESSION);
+        var bus = new DBusConnection.for_address_sync (
+            test_bus.get_bus_address (),
+            DBusConnectionFlags.AUTHENTICATION_CLIENT | DBusConnectionFlags.MESSAGE_BUS_CONNECTION
+        );
         tailscale = new FakeTailscale ();
         tailscale.bus = bus;
         bus.register_object ("/com/oculusdesktop/Tailscale1", tailscale);
         Bus.own_name_on_connection (bus, "com.oculusdesktop.tailscale", BusNameOwnerFlags.NONE);
         settle ();
+        return bus;
     } catch (Error e) {
         error ("%s", e.message);
+    }
+}
+
+private void reset_settings () {
+    var source = SettingsSchemaSource.get_default ();
+    foreach (unowned var id in SCHEMAS) {
+        var schema = source.lookup (id, true);
+        if (schema == null) {
+            error ("No schema %s", id);
+        }
+        var settings = new Settings.full (schema, null, null);
+        foreach (unowned var key in schema.list_keys ()) {
+            settings.reset (key);
+        }
     }
 }
 
@@ -461,6 +497,56 @@ private void a_returning_account_is_asked_only_what_is_new () {
     window.destroy ();
 }
 
+private class Fixture {
+    private unowned TestFunc body;
+    private bool ready = false;
+
+    public Fixture (TestFunc body) {
+        this.body = body;
+    }
+
+    public void set_up () {
+        pin_requests = new GenericArray<string> ();
+        pin_reply = "ok";
+        tailscale_bus = start_tailscale ();
+        ready = true;
+    }
+
+    public void run () {
+        body ();
+    }
+
+    // GLib also calls this when it frees a case that never ran
+    public void tear_down () {
+        if (!ready) {
+            return;
+        }
+        ready = false;
+        foreach (var window in Gtk.Window.list_toplevels ()) {
+            window.destroy ();
+        }
+        Onboarding.MainWindow.pages.remove_all ();
+        reset_settings ();
+        try {
+            tailscale_bus.close_sync ();
+        } catch (Error e) {
+            error ("%s", e.message);
+        }
+        tailscale_bus = null;
+        foreach (unowned var name in STATE) {
+            forget (name);
+        }
+    }
+}
+
+private GenericArray<Fixture> fixtures;
+
+private void add (TestSuite suite, string name, TestFunc body) {
+    var fixture = new Fixture (body);
+    fixtures.add (fixture);
+    suite.add (new TestCase (name, fixture.set_up, (TestFixtureFunc) fixture.run, fixture.tear_down));
+}
+
 public static int main (string[] args) {
     try {
         home = DirUtils.make_tmp ("onboarding-test-XXXXXX");
@@ -511,7 +597,6 @@ exit "$(cat "$HOME/pkexec.code")"
     put ("remotes/fedora.flatpakrepo", "");
 
     pin_requests = new GenericArray<string> ();
-    pin_reply = "ok";
 
     if (!start_display_and_bus ()) {
         return 77;
@@ -530,23 +615,35 @@ exit "$(cat "$HOME/pkexec.code")"
     } catch (Error e) {
         error ("%s", e.message);
     }
-    start_tailscale ();
     // The pages share the window class's settings and page list
     typeof (Onboarding.MainWindow).class_ref ();
 
-    Test.add_func ("/pin/state", pin_state_comes_from_the_service);
-    Test.add_func ("/pin/set", pin_is_checked_before_it_is_sent);
-    Test.add_func ("/pin/not-now", not_now_forgets_the_old_pin);
-    Test.add_func ("/software/sources", software_sources_follow_flatpak);
-    Test.add_func ("/dictation/on", dictation_downloads_then_starts);
-    Test.add_func ("/dictation/failures", dictation_explains_failures);
-    Test.add_func ("/dictation/available", dictation_is_not_offered_when_already_on);
-    Test.add_func ("/tailscale/sign-in", tailscale_signs_in);
-    Test.add_func ("/tailscale/refused", tailscale_switch_returns_when_it_cannot_change);
-    Test.add_func ("/preferences/saved", preferences_are_saved_as_they_are_chosen);
-    Test.add_func ("/preferences/look", the_look_is_saved);
-    Test.add_func ("/window/new-account", a_new_account_walks_through_every_page);
-    Test.add_func ("/window/returning", a_returning_account_is_asked_only_what_is_new);
+    fixtures = new GenericArray<Fixture> ();
+    var pin_suite = new TestSuite ("pin");
+    add (pin_suite, "state", pin_state_comes_from_the_service);
+    add (pin_suite, "set", pin_is_checked_before_it_is_sent);
+    add (pin_suite, "not-now", not_now_forgets_the_old_pin);
+    TestSuite.get_root ().add_suite ((owned) pin_suite);
+    var software_suite = new TestSuite ("software");
+    add (software_suite, "sources", software_sources_follow_flatpak);
+    TestSuite.get_root ().add_suite ((owned) software_suite);
+    var dictation_suite = new TestSuite ("dictation");
+    add (dictation_suite, "on", dictation_downloads_then_starts);
+    add (dictation_suite, "failures", dictation_explains_failures);
+    add (dictation_suite, "available", dictation_is_not_offered_when_already_on);
+    TestSuite.get_root ().add_suite ((owned) dictation_suite);
+    var tailscale_suite = new TestSuite ("tailscale");
+    add (tailscale_suite, "sign-in", tailscale_signs_in);
+    add (tailscale_suite, "refused", tailscale_switch_returns_when_it_cannot_change);
+    TestSuite.get_root ().add_suite ((owned) tailscale_suite);
+    var preferences_suite = new TestSuite ("preferences");
+    add (preferences_suite, "saved", preferences_are_saved_as_they_are_chosen);
+    add (preferences_suite, "look", the_look_is_saved);
+    TestSuite.get_root ().add_suite ((owned) preferences_suite);
+    var window_suite = new TestSuite ("window");
+    add (window_suite, "new-account", a_new_account_walks_through_every_page);
+    add (window_suite, "returning", a_returning_account_is_asked_only_what_is_new);
+    TestSuite.get_root ().add_suite ((owned) window_suite);
     var result = Test.run ();
     test_bus.stop ();
     return result;
